@@ -197,9 +197,9 @@ modal volume get vla-quant-libero-results /libero_baselines/pi05_libero_spatial_
 modal volume get vla-quant-libero-results /libero_baselines/pi05_libero_spatial_1779652538.json ./pi05_libero_spatial_1779652538.json
 
 # Run Smoke Test (Used to get the .png)
-# WARNING Dump Quant will dump .npz file which was fetched from modal under 
-# /reports/comparison_gr00t and /reports/comparison_pi05
-# --dump quant will add SIGNIFICANT OVERHEAD TO RUNNING!!!!!!!!!!!!!
+WARNING Dump Quant will dump .npz file which was fetched from modal under 
+/reports/comparison_gr00t and /reports/comparison_pi05
+--dump quant will add SIGNIFICANT OVERHEAD TO RUNNING!!!!!!!!!!!!!
 modal run scripts/modal_libero_baselines.py::run_gr00t \
     --suite libero_spatial \
     --episodes-per-task 1 \
@@ -230,3 +230,5 @@ modal run --detach scripts/modal_libero_baselines.py::run_quant_matrix \
   --episodes-per-task 15 \       
   --n-envs 5 \
   --output-dir reports/gr00t_matrix
+
+Note: forgot email account with original github acct so can't reset password to log in.
