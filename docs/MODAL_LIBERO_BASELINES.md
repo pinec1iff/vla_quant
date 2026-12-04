@@ -240,3 +240,6 @@ modal run --detach scripts/modal_libero_baselines.py::run_quant_matrix \
 # Output data of interest for ease of access:
 # Note: Plots of interest are .png files for drift under reports/comparison_* 
 # Also gr00t_matrix and pi05_matrix and openvla_sanity contain memory, quantized layers, and accuracy info mentioned in report
+
+OpenPI repo here: https://github.com/alpine100/Open-VLI
+Gr00t Repo here: https://github.com/alpine100/GR00T

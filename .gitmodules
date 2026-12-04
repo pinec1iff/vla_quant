@@ -1,0 +1,6 @@
+[submodule "third_party/Isaac-GR00T"]
+	path = third_party/Isaac-GR00T
+	url = https://github.com/pinec1iff/vla_quant_groot
+[submodule "third_party/openpi"]
+	path = third_party/openpi
+	url = https://github.com/pinec1iff/vla_quant_pi
