@@ -17,6 +17,12 @@ modal setup
 
 The current runner uses public checkpoint locations. If Hugging Face access policy changes for your account, add a Modal secret and wire it into `run_gr00t` with `secrets=[modal.Secret.from_name("huggingface-secret")]`.
 
+```
+git submodule update --init --recursive
+```
+
+Clone Gr00t and pi submodules
+
 ## Quick smoke tests
 
 Run tiny jobs first to validate build, downloads, EGL, and policy server/client wiring:
